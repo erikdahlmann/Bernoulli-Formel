@@ -4,40 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Die Bernoulli-Formel</title>
-<style>
-  :root { --papier: #fbfaf7; --tinte: #2b2b33; --rot: #e2653f; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 28px;
-    padding: 32px 16px;
-    background: var(--papier);
-    color: var(--tinte);
-    font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
-  }
-  h1 { margin: 0; font-size: clamp(28px, 5vw, 48px); font-weight: 700; text-align: center; }
-  h1::after { content: ""; display: block; width: 120px; height: 6px; margin: 12px auto 0; border-radius: 3px; background: var(--rot); }
-  .weiter { display: inline-flex; gap: 10px; padding: 12px 22px; border-radius: 14px; background: var(--rot); color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 8px 20px rgba(226, 101, 63, .3); }
-  video {
-    width: min(100%, 1100px);
-    aspect-ratio: 16 / 9;
-    border-radius: 14px;
-    background: #000;
-    box-shadow: 0 18px 50px rgba(40, 35, 30, 0.18);
-  }
-</style>
+<link rel="stylesheet" href="design/stil.css?v=76b564">
 </head>
-<body>
+<body class="band-1 film">
+  <!-- reihe --><nav class="reihe" aria-label="Alle Stochastik-Seiten"><a class="b1" href="https://dm-pkg.de/Bernoulli-Formel/uebungen/" aria-current="page"><span>1</span> <span class="name">Bernoulli-Formel</span></a><a class="b2" href="https://dm-pkg.de/binomialverteilung-uebungen/"><span>2</span> <span class="name">Binomialverteilung</span></a><a class="b3" href="https://dm-pkg.de/erwartungswert-standardabweichung/"><span>3</span> <span class="name">Erwartungswert</span></a><a class="b4" href="https://dm-pkg.de/hypothesentest/uebungen/"><span>4</span> <span class="name">Hypothesentest</span></a><a class="b5" href="https://dm-pkg.de/normalverteilung-uebungen/"><span>5</span> <span class="name">Normalverteilung</span></a></nav><script>{const r=document.querySelector(".reihe"),a=r.querySelector("[aria-current]");r.scrollLeft=a.offsetLeft-r.offsetLeft-20}</script><!-- /reihe -->
+  <main class="breite">
   <h1>Die Bernoulli-Formel</h1>
   <video controls preload="metadata" playsinline poster="vorschau.jpg?v=2">
     <source src="bernoulli-formel.mp4?v=2" type="video/mp4">
     Dein Browser kann dieses Video nicht abspielen.
   </video>
-  <a class="weiter" href="uebungen/">Zu den Übungsaufgaben →</a>
+  <a class="knopf" href="uebungen/">Zu den Übungsaufgaben</a>
+  </main>
 <!-- rechtliches --><style>.erik-recht{font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:center;padding:18px 12px 22px;opacity:.75}.erik-recht a{color:inherit}@media print{.erik-recht{display:none}}</style><footer class="erik-recht"><a href="https://dm-pkg.de/impressum.html">Impressum</a> · <a href="https://dm-pkg.de/datenschutz.html">Datenschutz</a></footer><!-- /rechtliches --></body>
 </html>
